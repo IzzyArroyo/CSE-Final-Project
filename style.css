@@ -1,0 +1,337 @@
+/* ============================
+   GLOBAL THEME & BASE STYLES
+   ============================ */
+
+:root {
+  --bg: #f5f7f3;
+  --text: #1e1f22;
+  --subtext: #5f6368;
+  --card: #ffffff;
+  --accent: #2e7d32;      /* Deep outdoor green */
+  --accent-dark: #1b5e20;
+  --soft-green: #d7e8d4;
+  --radius: 14px;
+  --shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  --font: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ============================
+   NAVBAR
+   ============================ */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--card);
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 18px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  transition: 0.2s ease;
+}
+
+.navbar nav a:hover {
+  background: var(--soft-green);
+}
+
+.navbar .active {
+  background: var(--accent);
+  color: white !important;
+}
+
+/* ============================
+   TITLE PAGE SECTION
+   ============================ */
+
+.hero {
+  height: 65vh;
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=65")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.hero-content {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin: 0 0 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: var(--subtext);
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.search-bar button:hover {
+  background: var(--accent-dark);
+}
+
+/* ============================
+   FEATURE CARDS 
+   ============================ */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  padding: 40px 40px;
+}
+
+.feature-card {
+  background: var(--card);
+  padding: 26px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h2 {
+  margin-top: 0;
+}
+
+/* ============================
+   PAGE HEADERS
+   ============================ */
+
+.page-header {
+  padding: 120px 40px 20px;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--subtext);
+}
+
+/* ============================
+   TRIP SUGGESTOR FORM
+   ============================ */
+
+.form-section {
+  padding: 20px 40px;
+}
+
+#trip-form {
+  display: grid;
+  gap: 16px;
+  max-width: 450px;
+  margin: auto;
+  background: var(--card);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+#trip-form select {
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+}
+
+#trip-form button {
+  padding: 12px;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ============================
+   RESULTS SECTION
+   ============================ */
+
+.results-section {
+  padding: 40px;
+}
+
+#results-container {
+  display: grid;
+  gap: 20px;
+}
+
+.result-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ============================
+   SAVED TRIPS PAGE
+   ============================ */
+
+#saved-container {
+  display: grid;
+  gap: 20px;
+  padding: 40px;
+}
+
+.saved-item {
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.saved-item button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+#saved-container {
+  display: grid;
+  gap: 20px;
+  padding: 40px;
+}
+
+.saved-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.saved-card button {
+  background: rgb(29, 105, 50);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.saved-card button:hover {
+  background: rgb(7, 83, 44);
+}
+
+
+/* ============================
+   (Weather Page)
+   ============================ */
+
+.weather-layout {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+#map {
+  flex: 2;
+  height: 70vh;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+#info-panel {
+  flex: 1;
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+
+@media (max-width: 780px) {
+  .weather-layout {
+    flex-direction: column;
+  }
+
+  #map {
+    height: 50vh;
+  }
+}

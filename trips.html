@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trip Suggestor</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Outdoor Adventure Hub</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="weather.html">Weather</a>
+      <a href="trips.html" class="active">Trips</a>
+      <a href="saved.html">Saved</a>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Trip Suggestor</h1>
+    <p>Tell us what kind of adventure you're craving and we’ll recommend a national park trip.</p>
+  </section>
+
+  <section class="trip-form-container">
+    <form id="trip-form">
+      <label>Preferred Activity</label>
+      <select id="activity">
+        <option value="">Choose one...</option>
+        <option value="hiking">Hiking</option>
+        <option value="boating">Boating</option>
+        <option value="skiing">Skiing / Winter Sports</option>
+        <option value="whitewater">Whitewater Activities</option>
+      </select>
+
+      <label>Region</label>
+      <select id="region">
+        <option value="">Select Region...</option>
+        <option value="northeast">Northeast</option>
+        <option value="southeast">Southeast</option>
+        <option value="midwest">Midwest</option>
+        <option value="southwest">Southwest</option>
+        <option value="rockies">Rockies</option>
+        <option value="northwest">Northwest</option>
+        <option value="alaska">Alaska</option>
+        <option value="pacific">Pacific Islands</option>
+      </select>
+
+      <label>Planning Difficulty</label>
+      <select id="planning">
+        <option value="">Choose...</option>
+        <option value="easy">Easy to Plan</option>
+        <option value="medium">Semi-Involved</option>
+        <option value="hard">Very Involved</option>
+      </select>
+      
+
+      <button type="button" id="suggest-btn">Find My Trip</button>
+      <div id="trip-details"></div>
+    </form>
+    <div id="trip-details"></div>
+
+  </section>
+
+  <section id="results-container"></section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

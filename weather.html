@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Tracker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet Map Library -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Outdoor Adventure Hub</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="weather.html" class="active">Weather</a>
+      <a href="trips.html">Trips</a>
+      <a href="saved.html">Saved</a>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Weather Tracker</h1>
+    <p>Click a park marker or choose from the dropdown to see weather.</p>
+
+    <select id="park-select">
+      <option value="">Select a park...</option>
+      <option value="Yosemite">Yosemite</option>
+      <option value="Yellowstone">Yellowstone</option>
+      <option value="Zion">Zion</option>
+      <option value="Acadia">Acadia</option>
+      <option value="Grand Canyon">Grand Canyon</option>
+      <option value="Rocky Mountain">Rocky Mountain</option>
+    </select>
+  </section>
+
+  <div class="weather-layout">
+    <div id="map"></div>
+
+    <aside id="info-panel">
+      <h2 id="park-title">Select a Park</h2>
+      <p id="weather-summary"></p>
+      <p id="temp-display"></p>
+
+      <button id="toggle-unit">°F</button>
+      <button id="load-forecast">7-Day Forecast</button>
+
+      <div id="forecast"></div>
+      <div id="parkExtras"></div>
+
+
+
+      <h3>Park Alerts</h3>
+      <ul id="park-alerts"></ul>
+
+      <h3>Campgrounds</h3>
+      <ul id="park-campgrounds"></ul>
+
+      <h3>Activities</h3>
+      <ul id="park-activities"></ul>
+    </aside>
+  </div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+ 
